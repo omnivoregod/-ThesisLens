@@ -1,0 +1,16 @@
+**
+!Dockerfile
+!requirements.txt
+!src/
+!src/**
+!web/
+!web/**
+**/.env*
+**/__pycache__
+**/*.pyc
+**/*.log
+**/*.pdf
+**/*.sqlite*
+**/*.db*
+**/*.pem
+**/*.key
